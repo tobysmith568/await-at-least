@@ -59,6 +59,6 @@
     "eslint": "^10.14.0",
     "license-cop": "^2.2.1",
     "tsdown": "^0.23.5",
-    "typescript": "^6.0.0"
+    "typescript": "^7.0.0"
   }
 }
